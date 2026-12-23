@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Birthday Tribute ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars"></div>
+
+<!-- FINAL EXPLOSION OVERLAY -->
+<div id="darkExplosion">
+    <div class="explosion-core"></div>
+</div>
+
+<!-- PAGE 1: INVITATION -->
+<section class="page active" id="page1">
+    <div class="content">
+        <h1>Hey Sridhar! ✨</h1>
+        <p>Someone has a surprise for you...</p>
+
+        <div class="envelope-stage">
+            <div class="envelope" id="envelope">
+                <div class="envelope-back"></div>
+
+                <div class="letter" id="smallLetter">
+                    <h3>Dear Sridhar ❤️</h3>
+                    <p>A little surprise is waiting for you!</p>
+                    <p>Are you ready? ✨</p>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+            </div>
+        </div>
+
+        <button id="openInvitation">Open Your Invitation 💌</button>
+
+        <div id="invitationMessage" hidden>
+            <h2>Your Magical Surprise Awaits! 🌟</h2>
+            <p>I've prepared something special just for you.</p>
+            <button data-next="page2">Let's Begin ✨</button>
+        </div>
+    </div>
+</section>
+
+<!-- PAGE 2: GIFT -->
+<section class="page" id="page2">
+    <div class="content">
+        <h1>A Special Gift For You 🎁</h1>
+        <p>Something magical is waiting inside...</p>
+
+        <button class="gift" id="gift">
+            <span class="gift-lid"></span>
+            <span class="gift-body"></span>
+            <span class="gift-ribbon"></span>
+            <span class="gift-bow">🎀</span>
+        </button>
+
+        <p id="giftHint">Click the gift to open it ✨</p>
+
+        <div id="posterReveal" hidden>
+            <img src="assets/birthday-image.png"
+                 alt="Birthday poster"
+                 class="birthday-poster">
+
+            <h2>Happy Birthday, Sridhar! ❤️</h2>
+            <p>A little surprise, made with lots of love. 🥹</p>
+
+            <button data-next="page3">Continue ✨</button>
+        </div>
+    </div>
+</section>
+
+<!-- PAGE 3: FIVE QUALITIES -->
+<section class="page" id="page3">
+    <div class="quality-confetti" id="qualityConfetti"></div>
+    <div class="content">
+
+        <div class="appreciate-title">
+    <span style="--i:0">F</span>
+    <span style="--i:1">I</span>
+    <span style="--i:2">V</span>
+    <span style="--i:3">E</span>
+    <span class="space"></span>
+    <span style="--i:4">T</span>
+    <span style="--i:5">H</span>
+    <span style="--i:6">I</span>
+    <span style="--i:7">N</span>
+    <span style="--i:8">G</span>
+    <span style="--i:9">S</span>
+    <span class="space"></span>
+    <span style="--i:10">I</span>
+    <span class="space"></span>
+    <span style="--i:11">A</span>
+    <span style="--i:12">P</span>
+    <span style="--i:13">P</span>
+    <span style="--i:14">R</span>
+    <span style="--i:15">E</span>
+    <span style="--i:16">C</span>
+    <span style="--i:17">I</span>
+    <span style="--i:18">A</span>
+    <span style="--i:19">T</span>
+    <span style="--i:20">E</span>
+</div>
+<div class="emoji-rain" id="emojiRain"></div>
+        <h1>You're Special ❤️</h1>
+
+        <div class="quality-card" id="qualityCard">
+            <p id="qualityNumber">1 / 5</p>
+            <div class="quality-icon" id="qualityIcon">❤️</div>
+            <h2 id="qualityTitle">Your Caring Nature</h2>
+            <p id="qualityText">
+                Unna sutthi irukkuravangala romba nalla care pannuva.
+            </p>
+        </div>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <div class="controls">
+            <button class="secondary" id="previousBtn" disabled>
+                ← Previous
+            </button>
+            <button id="nextQualityBtn">Next →</button>
+        </div>
+    </div>
+</section>
+
+<!-- PAGE 4: HEARTFELT LETTER -->
+<section class="page" id="page4">
+    <div class="content letter-page">
+        <p class="eyebrow">SOME WORDS FROM MY HEART 💗</p>
+        <h1>A Letter From My Heart 💌</h1>
+
+        <div class="heart-letter">
+
+            <h2>Dear Sridhar ❤️</h2>
+
+            <p>Daily un kooda pesuradhu enakku oru habit mattum illa. Adhu en everyday life-la oru beautiful part. En life-la enakku kidaicha romba special person nee. 🥹</p>
+
+            <p>Sometimes, naan unna hurt pannirukken. Adhellam nenachu paatha, first un kitta sorry sollanum. Aana naan unna hurt pannirundhaalum, adhellam thaandi marubadiyum en kitta vandhu pesura. Adhukku romba thanks. ❤️</p>
+
+            <p>Onnu mattum eppovum nyabagam vechikko da. Unakku yaarum illa, nee thaniya irukka nu eppovume feel pannadha. Unakkaaga naan eppovume iruppen. Un happiness-la mattum illa, un kashtamaana situations-layum un kooda irukkanum nu aasai paduren. Nee enna venumnaalum en kitta share pannalaam. Un feelings-ah naan eppovume understand panna try pannuven. 🫂</p>
+
+            <p>Nee un life-la neraya struggles face pannittu irukka. Aana andha struggles ellam seekirama overcome panni, un life-la nee ninaikkura ellaa goals-um achieve pannanum. Nee enna achieve pannanum nu aasai paduriyo, adhellam oru naal kandippa achieve pannanum. Un success-ah paathu naanum romba happy-ah feel pannanum. Evlo problems vandhaalum adhellam thaandi nee sirichittu irukkanum. Un face-la irukkura andha smile eppovume maraiya koodaadhu nu dhaan naan aasai paduren. ✨</p>
+
+            <p>Namma rendu perukkum sanda vandhaalum, naan pannadhu thappu na adha enakku puriya vaikka try pannu. Sila neram udane puriyama pogalam. Aana konjam time aana piragu, en thappai naane purinjittu un kitta vandhu pesiduven. Adhukkaaga namma pirinjidalam nu mattum nenachidaadha. Enakku nee life long venum da. ❤️</p>
+
+            <p>Ippo un kooda neraya time spend panna mudiyama irukkalam. Aana oru naal indha situation ellam change aagum nu namburen. I really miss you so much. I wish I could spend more time with you, talk with you, and create more beautiful memories together. Nammakulla evlo misunderstandings vandhaalum, adhellam pesi solve pannittu life long happy-ah irukkanum. Time maaralaam, situations maaralaam, namma life-la neraya changes varalaam. Aana namma bond mattum eppovum special-ah irukkanum. 💫</p>
+
+            <p>Unna paakkumbodhu mattum illa da, unna nenachale enakku oru thani santhosham varum. Un kooda spend panna andha naala naan eppovume marakka maatten. Andha naal naan romba happy-ah irundhen. Andha memories enakku eppovume special-ah irukkum. 🌷</p>
+
+            <p>Innum oru vishayam da... Nee ithuvarikum unmaiyave manasaara sirichittu irukkiya, illa un feelings ellathayum mathavangalukku theriyakoodaadhu nu maraichittu sirikkiriya nu enakku theriyala. Sila neram un manasula evlo kashtam irundhaalum, adha veliya kaattama sirichittu iruppiyo nu kooda thonum. Aana ini varra ovvoru naalum, un manasula endha baaramum illaama, manasaara sirikkira andha unmaiyaana sirippai dhaan naan paakkanum nu aasai paduren. Un life-la inime varra ovvoru santhoshamaana moment-layum un genuine smile irukkanum. Andha sirippukku pinnadi endha kashtamum, maraikkapatta sogamum irukka koodaadhu. Nee manasaara happy-ah irukkuradha paakkuradhu dhaan enakku romba periya santhosham da. 🥹❤️</p>
+
+            <p>Ennoda ore aasai enna theriyuma da? Unna life long kashtapadaama paathukkanum. Unakku varra kashtangal ellathayum mudinja alavukku un kooda share pannikanum. Nee tired-ah irukkumbodhu unakku konjam aarudhala irukkanum. Nee sad-ah irukkumbodhu unna sirikka vaikka mudiyanum. Un life-la evlo problems vandhaalum, unna thaniya feel panna vidaama un kooda irukkanum. Unakku thevaiyaana nerathula naan unakku support-ah irukkanum. Unakku ellame perfect-ah irukkanum nu illa, aana nee eppovume happy-ah irukkanum. Un sirippai paathutte naanum happy-ah irukkanum. Idhu dhaan ennoda manasula irukkura ore aasai da. 🫂</p>
+
+            <p>Innum oru vishayam sollanum da. Un life-la yaaru vandhaalum sari, evlo special-ah irundhaalum sari, avangalukkaaga un family-ah mattum eppovume vittuk kuduthuraadha. Un first priority eppovume un family-ah dhaan irukkanum nu naan aasai paduren. Adhu naan-ah irundhaalum kooda, nee un family-ku dhaan first priority kudukkanum. Yenna, unna indha alavukku valarthu, un mela ivlo anbu vechirukkura avanga un life-la romba special. Naan un life-la irukkanum, un kooda happy-ah irukkanum nu aasai paduren. Aana adha vida mukkiyam, nee un family-oda eppovume happy-ah irukkanum. Idhu dhaan naan un kitta aasai padura oru vishayam. Indha aasaiya nee eppovume marandhuraama neravethanum da. ❤️</p>
+
+            <p>Naan idhellam daily solla maaten. But one thing I want you to know... Nee eppovum happy-ah irukkanum. Unna en life-la lose panna virumbala. 🥺</p>
+
+            <p>You are a genuinely good soul, Sridhar. The way you care for others and understand their feelings makes you so special. I'm lucky to have you in my life. ❤️</p>
+
+            <p>Nee en life-la evlo important theriyuma da? Yaarukkaagavum unna naan lose pannida koodaadhu nu nenakkuren. Enakku nee avlo special. 💗</p>
+
+            <h2 class="piece">You are a piece of my heart. ❤️</h2>
+
+            <p>Thank you for being such a special part of my life. 🌷</p>
+
+            <h2 class="birthday-line">Happy Birthday, Sridhar! 🎂❤️</h2>
+
+            <h2 class="piece">Love you so much. Keep smiling always. ❤️✨</h2>
+
+        </div>
+
+        <button data-next="page5">Continue ✨</button>
+    </div>
+</section>
+
+
+<!-- PAGE 5: COSMIC CONNECTION -->
+
+<section class="page" id="page5">
+    <div class="content">
+
+        <p class="eyebrow">OUR COSMIC CONNECTION 🌌</p>
+
+        <h1>Some Bonds Are Written In The Stars</h1>
+
+        <div class="connection-image">
+            <img src="assets/cosmic-couple.webp" alt="Our special image">
+        </div>
+
+        <h2>Two Souls, One Beautiful Connection ❤️</h2>
+
+        <p class="subtitle">
+            No matter how far life takes us, you'll always be special to me.
+        </p>
+
+        <!-- PROMISE BUTTON -->
+        <button id="promiseBtn">
+            A Little Promise For You 💌
+        </button>
+
+        <!-- HIDDEN PROMISE CONTENT -->
+        <div id="promiseContent" class="promise-content">
+
+            <p class="eyebrow">A LITTLE FOREVER WITH YOU 🌙</p>
+
+            <h2>One Day, We'll Look Back... ❤️</h2>
+
+            <p>
+                Ippo namma life-la nadakkura indha chinna chinna
+                moments ellam, oru naal namakku beautiful
+                memories-ah maarum.
+            </p>
+
+            <p>
+                Namma serndhu innum neraya places explore
+                pannanum, pudhu pudhu things try pannanum,
+                reason illama sirikkanum, chinna chinna
+                vishayathukkellam sandhoshappadanum.
+            </p>
+
+            <p>
+                Sometimes perfect days venam...
+                Un kooda irukkura ordinary days kooda
+                special-ah irundha podhum.
+            </p>
+
+            <p>
+                Namma rendu perum grow aaganum, namma dreams-ah
+                achieve pannanum, and namma life-la nadakkura
+                beautiful moments-ah serndhu celebrate pannanum.
+            </p>
+
+            <h3>And my favourite future memory? 🥹</h3>
+
+            <h2>Celebrating many more birthdays with you. ❤️</h2>
+
+            <h2 class="promise-ending">
+                To Us, And Our Unwritten Story... ✨
+            </h2>
+
+        </div>
+
+        <button data-next="page6">
+            One Last Surprise ✨
+        </button>
+
+    </div>
+</section>
+
+
+<!-- PAGE 6: BIRTHDAY CELEBRATION -->
+<section class="page" id="page6">
+    <div class="final-celebration" id="finalCelebration">
+    <div class="celebration-stars"></div>
+    <div class="golden-particles" id="goldenParticles"></div>
+</div>
+    <div class="content">
+        <p class="eyebrow">A WISH JUST FOR YOU ✨</p>
+        <h1>Make a Wish, Sridhar! 🎂</h1>
+
+        <div class="cake" id="cake">
+
+            <div class="candle candle1">
+                <span class="flame"></span>
+            </div>
+
+            <div class="candle candle2">
+                <span class="flame"></span>
+            </div>
+
+            <div class="candle candle3">
+                <span class="flame"></span>
+            </div>
+
+            <div class="cake-top">
+                <div class="strawberry">🍓</div>
+                <div class="strawberry">🍓</div>
+                <div class="strawberry">🍓</div>
+                <span class="cream">🍒</span>
+            </div>
+
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+
+            <div class="cake-decoration">🍫 🍓 🍫</div>
+
+            <div class="plate"></div>
+
+        </div>
+
+        <button id="blowCandles">Blow the Candles 🎂</button>
+
+        <div id="finalMessage" hidden>
+            <h2>Once Again, Happiest Birthday Sridhar! ❤️</h2>
+            <p>May your life always be filled with happiness, success and endless smiles. ✨</p>
+            <h2>Keep Smiling Always! 🥹❤️</h2>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
