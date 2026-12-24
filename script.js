@@ -545,13 +545,28 @@ promiseBtn.addEventListener("click", function () {
     promiseBtn.style.display = "none";
 
 });
+
+
+/* ========================================
+   BACKGROUND MUSIC - MOBILE + DESKTOP
+======================================== */
+
 const bgMusic = document.getElementById("bgMusic");
 
-document.addEventListener("click", function startMusic() {
-    bgMusic.volume = 0.4;
+bgMusic.volume = 0.4;
 
-    bgMusic.play().catch(error => {
-        console.log("Music playback failed:", error);
-    });
+openInvitation.addEventListener("click", async function () {
 
-}, { once: true });
+    try {
+
+        await bgMusic.play();
+
+        console.log("Background music started!");
+
+    } catch (error) {
+
+        console.log("Music playback error:", error);
+
+    }
+
+});
