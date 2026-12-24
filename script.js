@@ -545,3 +545,13 @@ promiseBtn.addEventListener("click", function () {
     promiseBtn.style.display = "none";
 
 });
+const bgMusic = document.getElementById("bgMusic");
+
+document.addEventListener("click", function startMusic() {
+    bgMusic.volume = 0.4;
+
+    bgMusic.play().catch(error => {
+        console.log("Music playback failed:", error);
+    });
+
+}, { once: true });
